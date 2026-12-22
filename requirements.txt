@@ -1,0 +1,7 @@
+numpy
+torch
+pybind11
+setuptools
+fastapi
+uvicorn
+pytest
